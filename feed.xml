@@ -5,7 +5,7 @@
     <link>https://www.cnmv.es/portal/Consultas/Directivos-Consulta</link>
     <description>Operaciones de directivos y personas vinculadas publicadas por la CNMV.</description>
     <language>es-ES</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:53:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:38:26 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link href="https://raw.githubusercontent.com/plis2100/cnmv-directivos-rss/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -78,6 +78,14 @@
       <guid isPermaLink="false">6f882f46321b51f8035a115beb92b5f02d5b170006816223a56b070acdf2a1b9</guid>
       <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;FECHA DE PUBLICACIÓN CNMV:&lt;/strong&gt; 30/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Empresa:&lt;/strong&gt; VISCOFAN, S.A.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Declarante:&lt;/strong&gt; SANTIAGO DOMECQ BOHORQUEZ&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número de registro:&lt;/strong&gt; 2026149947&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Motivo:&lt;/strong&gt; Persona con Responsabilidad de Dirección&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;strong&gt;OPERACIONES DECLARADAS&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Venta:&lt;/strong&gt; 8.000 acciones; &lt;strong&gt;precio:&lt;/strong&gt; 59,7700 EUR; &lt;strong&gt;fecha de operación:&lt;/strong&gt; 05/03/2026; &lt;strong&gt;mercado:&lt;/strong&gt; XMAD.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Venta:&lt;/strong&gt; 1.191 acciones; &lt;strong&gt;precio:&lt;/strong&gt; 56,4900 EUR; &lt;strong&gt;fecha de operación:&lt;/strong&gt; 16/11/2026; &lt;strong&gt;mercado:&lt;/strong&gt; XMAD.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Venta:&lt;/strong&gt; 6.785 acciones; &lt;strong&gt;precio:&lt;/strong&gt; 56,2900 EUR; &lt;strong&gt;fecha de operación:&lt;/strong&gt; 17/11/2026; &lt;strong&gt;mercado:&lt;/strong&gt; XMAD.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.cnmv.es/webservices/verdocumento/ver?e=sD0AWz9aGcZUqBu0dh0YGVr%2bJX%2fUh4M86JKDEILb3VH00jEuhbk%2bTc0vHNC%2bVxBv"&gt;Abrir documento oficial de la CNMV&lt;/a&gt;&lt;/p&gt;</description>
+      <category>CNMV DIRECTIVOS</category>
+    </item>
+    <item>
+      <title>30/11/2026 | CNMV DIRECTIVOS | NYESA VALORES CORPORACION, S.A. | Pedro Rodríguez Fernández | VENTA: 4.398.000 acciones | 0,0100 EUR | Operación: 27/11/2026 | XMAD</title>
+      <link>https://www.cnmv.es/webservices/verdocumento/ver?e=PKnCn32rThnVgXtsookbXudU%2bXNZArMR6d3SkpzMLKf00jEuhbk%2bTc0vHNC%2bVxBv</link>
+      <guid isPermaLink="false">b1dc66febdc351fbd412c6875eeb86b0256aa59c07d6270b9d025f42a3af13dc</guid>
+      <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;FECHA DE PUBLICACIÓN CNMV:&lt;/strong&gt; 30/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Empresa:&lt;/strong&gt; NYESA VALORES CORPORACION, S.A.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Declarante:&lt;/strong&gt; Pedro Rodríguez Fernández&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número de registro:&lt;/strong&gt; 2026150229&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Motivo:&lt;/strong&gt; Persona con Responsabilidad de Dirección&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;strong&gt;OPERACIONES DECLARADAS&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Venta:&lt;/strong&gt; 4.398.000 acciones; &lt;strong&gt;precio:&lt;/strong&gt; 0,0100 EUR; &lt;strong&gt;fecha de operación:&lt;/strong&gt; 27/11/2026; &lt;strong&gt;mercado:&lt;/strong&gt; XMAD.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.cnmv.es/webservices/verdocumento/ver?e=PKnCn32rThnVgXtsookbXudU%2bXNZArMR6d3SkpzMLKf00jEuhbk%2bTc0vHNC%2bVxBv"&gt;Abrir documento oficial de la CNMV&lt;/a&gt;&lt;/p&gt;</description>
       <category>CNMV DIRECTIVOS</category>
     </item>
     <item>

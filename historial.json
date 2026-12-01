@@ -135,6 +135,21 @@
     "detalle_extraido": true
   },
   {
+    "id": "b1dc66febdc351fbd412c6875eeb86b0256aa59c07d6270b9d025f42a3af13dc",
+    "registro": "2026150229",
+    "titulo": "30/11/2026 | CNMV DIRECTIVOS | NYESA VALORES CORPORACION, S.A. | Pedro Rodríguez Fernández | VENTA: 4.398.000 acciones | 0,0100 EUR | Operación: 27/11/2026 | XMAD",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=PKnCn32rThnVgXtsookbXudU%2bXNZArMR6d3SkpzMLKf00jEuhbk%2bTc0vHNC%2bVxBv",
+    "url_empresa": "https://www.cnmv.es/portal/Consultas/datosentidad.aspx?nif=A-08074320",
+    "url_documento": "https://www.cnmv.es/webservices/verdocumento/ver?e=PKnCn32rThnVgXtsookbXudU%2bXNZArMR6d3SkpzMLKf00jEuhbk%2bTc0vHNC%2bVxBv",
+    "descripcion": "<p><strong>FECHA DE PUBLICACIÓN CNMV:</strong> 30/11/2026</p><p><strong>Empresa:</strong> NYESA VALORES CORPORACION, S.A.</p><p><strong>Declarante:</strong> Pedro Rodríguez Fernández</p><p><strong>Número de registro:</strong> 2026150229</p><p><strong>Motivo:</strong> Persona con Responsabilidad de Dirección</p><hr><p><strong>OPERACIONES DECLARADAS</strong></p><ul><li><strong>Venta:</strong> 4.398.000 acciones; <strong>precio:</strong> 0,0100 EUR; <strong>fecha de operación:</strong> 27/11/2026; <strong>mercado:</strong> XMAD.</li></ul><p><a href=\"https://www.cnmv.es/webservices/verdocumento/ver?e=PKnCn32rThnVgXtsookbXudU%2bXNZArMR6d3SkpzMLKf00jEuhbk%2bTc0vHNC%2bVxBv\">Abrir documento oficial de la CNMV</a></p>",
+    "fecha": "2026-11-30T12:00:00+01:00",
+    "empresa": "NYESA VALORES CORPORACION, S.A.",
+    "declarante": "Pedro Rodríguez Fernández",
+    "fecha_texto": "30/11/2026",
+    "motivo": "Persona con Responsabilidad de Dirección",
+    "detalle_extraido": true
+  },
+  {
     "id": "950b06078fd44997b2f5b456ef581cc76e4353d3e8d8b5a437abe58ad1a410bf",
     "registro": "2026149444",
     "titulo": "27/11/2026 | CNMV DIRECTIVOS | MIQUEL Y COSTAS & MIQUEL, S.A. | HACIA S.A. | COMPRA: 1.550 acciones | 9,7800 EUR | Operación: 24/11/2026 | XMAD | +3 operaciones",
