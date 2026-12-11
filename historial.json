@@ -1,5 +1,35 @@
 [
   {
+    "id": "65f4bd01216575b55f094df961eda7a2d2695d41aee7ccd93e23b73dcbe05505",
+    "registro": "2026153960",
+    "titulo": "11/12/2026 | CNMV DIRECTIVOS | CIRSA ENTERPRISES, S.A. | JUAN IGNACIO GRAU TRULLAS | VENTA: 4.900 acciones | 20,6000 EUR | Operación: 07/12/2026 | XMAD | +1 operaciones",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=v08xoXCw6Pr0SzamuDtkms49wNdroflO6Qt1dMUjFa%2f00jEuhbk%2bTc0vHNC%2bVxBv",
+    "url_empresa": "https://www.cnmv.es/portal/Consultas/datosentidad.aspx?nif=A87959649",
+    "url_documento": "https://www.cnmv.es/webservices/verdocumento/ver?e=v08xoXCw6Pr0SzamuDtkms49wNdroflO6Qt1dMUjFa%2f00jEuhbk%2bTc0vHNC%2bVxBv",
+    "descripcion": "<p><strong>FECHA DE PUBLICACIÓN CNMV:</strong> 11/12/2026</p><p><strong>Empresa:</strong> CIRSA ENTERPRISES, S.A.</p><p><strong>Declarante:</strong> JUAN IGNACIO GRAU TRULLAS</p><p><strong>Número de registro:</strong> 2026153960</p><p><strong>Motivo:</strong> Persona con Responsabilidad de Dirección</p><hr><p><strong>OPERACIONES DECLARADAS</strong></p><ul><li><strong>Venta:</strong> 4.900 acciones; <strong>precio:</strong> 20,6000 EUR; <strong>fecha de operación:</strong> 07/12/2026; <strong>mercado:</strong> XMAD.</li><li><strong>Venta:</strong> 4.900 acciones; <strong>precio:</strong> 20,8000 EUR; <strong>fecha de operación:</strong> 08/12/2026; <strong>mercado:</strong> XMAD.</li></ul><p><a href=\"https://www.cnmv.es/webservices/verdocumento/ver?e=v08xoXCw6Pr0SzamuDtkms49wNdroflO6Qt1dMUjFa%2f00jEuhbk%2bTc0vHNC%2bVxBv\">Abrir documento oficial de la CNMV</a></p>",
+    "fecha": "2026-12-11T12:00:00+01:00",
+    "empresa": "CIRSA ENTERPRISES, S.A.",
+    "declarante": "JUAN IGNACIO GRAU TRULLAS",
+    "fecha_texto": "11/12/2026",
+    "motivo": "Persona con Responsabilidad de Dirección",
+    "detalle_extraido": true
+  },
+  {
+    "id": "4ca10da6ac0ddc7e8459c1e1fb2af4957ae75dd63a47c0b537d5ccbb86f35e19",
+    "registro": "2026153995",
+    "titulo": "11/12/2026 | CNMV DIRECTIVOS | MAPFRE, S.A. | Juan Satrustegui Marcos | VENTA: 18.176 acciones | 4,0800 EUR | Operación: 09/12/2026 | XOFF | +1 operaciones",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=v08xoXCw6Pr0SzamuDtkmnRvH39zBaraWdf%2bHm5inaX00jEuhbk%2bTc0vHNC%2bVxBv",
+    "url_empresa": "https://www.cnmv.es/portal/Consultas/datosentidad.aspx?nif=A08055741",
+    "url_documento": "https://www.cnmv.es/webservices/verdocumento/ver?e=v08xoXCw6Pr0SzamuDtkmnRvH39zBaraWdf%2bHm5inaX00jEuhbk%2bTc0vHNC%2bVxBv",
+    "descripcion": "<p><strong>FECHA DE PUBLICACIÓN CNMV:</strong> 11/12/2026</p><p><strong>Empresa:</strong> MAPFRE, S.A.</p><p><strong>Declarante:</strong> Juan Satrustegui Marcos</p><p><strong>Número de registro:</strong> 2026153995</p><p><strong>Motivo:</strong> Persona Estrechamente Vinculada</p><hr><p><strong>OPERACIONES DECLARADAS</strong></p><ul><li><strong>Venta:</strong> 18.176 acciones; <strong>precio:</strong> 4,0800 EUR; <strong>fecha de operación:</strong> 09/12/2026; <strong>mercado:</strong> XOFF.</li><li><strong>Venta:</strong> 19.022 acciones; <strong>precio:</strong> 4,0800 EUR; <strong>fecha de operación:</strong> 09/12/2026; <strong>mercado:</strong> XOFF.</li></ul><p><a href=\"https://www.cnmv.es/webservices/verdocumento/ver?e=v08xoXCw6Pr0SzamuDtkmnRvH39zBaraWdf%2bHm5inaX00jEuhbk%2bTc0vHNC%2bVxBv\">Abrir documento oficial de la CNMV</a></p>",
+    "fecha": "2026-12-11T12:00:00+01:00",
+    "empresa": "MAPFRE, S.A.",
+    "declarante": "Juan Satrustegui Marcos",
+    "fecha_texto": "11/12/2026",
+    "motivo": "Persona Estrechamente Vinculada",
+    "detalle_extraido": true
+  },
+  {
     "id": "557ff918b8154aa438b93f7a6c403b30232d2f1e2ed89766f32e487875bb883e",
     "registro": "2026153408",
     "titulo": "10/12/2026 | CNMV DIRECTIVOS | CIRSA ENTERPRISES, S.A. | JUAN IGNACIO GRAU TRULLAS | VENTA: 8.082 acciones | 21,0000 EUR | Operación: 09/12/2026 | XMAD | +1 operaciones",
