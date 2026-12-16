@@ -60,6 +60,36 @@
     "detalle_extraido": true
   },
   {
+    "id": "a40114de9817c5d9ddd822d7551112c903c2489bae7c1cc83f92c01dc087e4e5",
+    "registro": "2026155246",
+    "titulo": "15/12/2026 | CNMV DIRECTIVOS | BANCO DE SABADELL, S.A. | LUIS DEULOFEU FUGUET | VENTA: 246.300 acciones | 3,4000 EUR | Operación: 11/12/2026 | XMAD",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=gu87MoErms5%2bX5JoHHUq5WB1%2bmkrmpuOlWFNqG3wOan00jEuhbk%2bTc0vHNC%2bVxBv",
+    "url_empresa": "https://www.cnmv.es/portal/Consultas/datosentidad.aspx?nif=A08000143",
+    "url_documento": "https://www.cnmv.es/webservices/verdocumento/ver?e=gu87MoErms5%2bX5JoHHUq5WB1%2bmkrmpuOlWFNqG3wOan00jEuhbk%2bTc0vHNC%2bVxBv",
+    "descripcion": "<p><strong>FECHA DE PUBLICACIÓN CNMV:</strong> 15/12/2026</p><p><strong>Empresa:</strong> BANCO DE SABADELL, S.A.</p><p><strong>Declarante:</strong> LUIS DEULOFEU FUGUET</p><p><strong>Número de registro:</strong> 2026155246</p><p><strong>Motivo:</strong> Persona con Responsabilidad de Dirección</p><hr><p><strong>OPERACIONES DECLARADAS</strong></p><ul><li><strong>Venta:</strong> 246.300 acciones; <strong>precio:</strong> 3,4000 EUR; <strong>fecha de operación:</strong> 11/12/2026; <strong>mercado:</strong> XMAD.</li></ul><p><a href=\"https://www.cnmv.es/webservices/verdocumento/ver?e=gu87MoErms5%2bX5JoHHUq5WB1%2bmkrmpuOlWFNqG3wOan00jEuhbk%2bTc0vHNC%2bVxBv\">Abrir documento oficial de la CNMV</a></p>",
+    "fecha": "2026-12-15T12:00:00+01:00",
+    "empresa": "BANCO DE SABADELL, S.A.",
+    "declarante": "LUIS DEULOFEU FUGUET",
+    "fecha_texto": "15/12/2026",
+    "motivo": "Persona con Responsabilidad de Dirección",
+    "detalle_extraido": true
+  },
+  {
+    "id": "932cc6e8744407d481aa4779f43373d5ccb73afd59d6a61eb545c562b5746a76",
+    "registro": "2026155232",
+    "titulo": "15/12/2026 | CNMV DIRECTIVOS | MAPFRE, S.A. | Carla Taboada Diez",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=gu87MoErms5%2bX5JoHHUq5bgFVYnOwxcxgjZhyrXRasn00jEuhbk%2bTc0vHNC%2bVxBv",
+    "url_empresa": "https://www.cnmv.es/portal/Consultas/datosentidad.aspx?nif=A08055741",
+    "url_documento": "https://www.cnmv.es/webservices/verdocumento/ver?e=gu87MoErms5%2bX5JoHHUq5bgFVYnOwxcxgjZhyrXRasn00jEuhbk%2bTc0vHNC%2bVxBv",
+    "descripcion": "<p><strong>FECHA DE PUBLICACIÓN CNMV:</strong> 15/12/2026</p><p><strong>Empresa:</strong> MAPFRE, S.A.</p><p><strong>Declarante:</strong> Carla Taboada Diez</p><p><strong>Número de registro:</strong> 2026155232</p><p><strong>Motivo:</strong> Persona con Responsabilidad de Dirección</p><hr><p><strong>Operaciones:</strong> no se pudieron extraer automáticamente del documento.</p><p><a href=\"https://www.cnmv.es/webservices/verdocumento/ver?e=gu87MoErms5%2bX5JoHHUq5bgFVYnOwxcxgjZhyrXRasn00jEuhbk%2bTc0vHNC%2bVxBv\">Abrir documento oficial de la CNMV</a></p>",
+    "fecha": "2026-12-15T12:00:00+01:00",
+    "empresa": "MAPFRE, S.A.",
+    "declarante": "Carla Taboada Diez",
+    "fecha_texto": "15/12/2026",
+    "motivo": "Persona con Responsabilidad de Dirección",
+    "detalle_extraido": true
+  },
+  {
     "id": "62707fd3c9ca79f8f516455bacb48d82f9e0e3528b03bad804ed071b4b47d96a",
     "registro": "2026154157",
     "titulo": "14/12/2026 | CNMV DIRECTIVOS | EBRO FOODS, S.A. | CORPORACIÓN ECONÓMICA DELTA, S.A. | COMPRA: 5.000 acciones | 17,7400 EUR | Operación: 11/12/2026 | XMAD",

@@ -5,7 +5,7 @@
     <link>https://www.cnmv.es/portal/Consultas/Directivos-Consulta</link>
     <description>Operaciones de directivos y personas vinculadas publicadas por la CNMV.</description>
     <language>es-ES</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:49:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:03:04 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link href="https://raw.githubusercontent.com/plis2100/cnmv-directivos-rss/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -38,6 +38,22 @@
       <guid isPermaLink="false">2ec91dc1fb74945c60e859bf9653576f15501b899e508c1d650fd23189604abc</guid>
       <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;FECHA DE PUBLICACIÓN CNMV:&lt;/strong&gt; 15/12/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Empresa:&lt;/strong&gt; RENTA 4 BANCO, S.A.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Declarante:&lt;/strong&gt; CARTERA DE DIRECTIVOS 2011, S.A.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número de registro:&lt;/strong&gt; 2026154948&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Motivo:&lt;/strong&gt; Persona Estrechamente Vinculada&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;strong&gt;OPERACIONES DECLARADAS&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Compra:&lt;/strong&gt; 609 acciones; &lt;strong&gt;precio:&lt;/strong&gt; 21,0000 EUR; &lt;strong&gt;fecha de operación:&lt;/strong&gt; 14/12/2026; &lt;strong&gt;mercado:&lt;/strong&gt; XMAD.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.cnmv.es/webservices/verdocumento/ver?e=pbJ17C3or7XK3l8VNzcHbmVL0KoZDXfNo5TqWwzEp0H00jEuhbk%2bTc0vHNC%2bVxBv"&gt;Abrir documento oficial de la CNMV&lt;/a&gt;&lt;/p&gt;</description>
+      <category>CNMV DIRECTIVOS</category>
+    </item>
+    <item>
+      <title>15/12/2026 | CNMV DIRECTIVOS | BANCO DE SABADELL, S.A. | LUIS DEULOFEU FUGUET | VENTA: 246.300 acciones | 3,4000 EUR | Operación: 11/12/2026 | XMAD</title>
+      <link>https://www.cnmv.es/webservices/verdocumento/ver?e=gu87MoErms5%2bX5JoHHUq5WB1%2bmkrmpuOlWFNqG3wOan00jEuhbk%2bTc0vHNC%2bVxBv</link>
+      <guid isPermaLink="false">a40114de9817c5d9ddd822d7551112c903c2489bae7c1cc83f92c01dc087e4e5</guid>
+      <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;FECHA DE PUBLICACIÓN CNMV:&lt;/strong&gt; 15/12/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Empresa:&lt;/strong&gt; BANCO DE SABADELL, S.A.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Declarante:&lt;/strong&gt; LUIS DEULOFEU FUGUET&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número de registro:&lt;/strong&gt; 2026155246&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Motivo:&lt;/strong&gt; Persona con Responsabilidad de Dirección&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;strong&gt;OPERACIONES DECLARADAS&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Venta:&lt;/strong&gt; 246.300 acciones; &lt;strong&gt;precio:&lt;/strong&gt; 3,4000 EUR; &lt;strong&gt;fecha de operación:&lt;/strong&gt; 11/12/2026; &lt;strong&gt;mercado:&lt;/strong&gt; XMAD.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.cnmv.es/webservices/verdocumento/ver?e=gu87MoErms5%2bX5JoHHUq5WB1%2bmkrmpuOlWFNqG3wOan00jEuhbk%2bTc0vHNC%2bVxBv"&gt;Abrir documento oficial de la CNMV&lt;/a&gt;&lt;/p&gt;</description>
+      <category>CNMV DIRECTIVOS</category>
+    </item>
+    <item>
+      <title>15/12/2026 | CNMV DIRECTIVOS | MAPFRE, S.A. | Carla Taboada Diez</title>
+      <link>https://www.cnmv.es/webservices/verdocumento/ver?e=gu87MoErms5%2bX5JoHHUq5bgFVYnOwxcxgjZhyrXRasn00jEuhbk%2bTc0vHNC%2bVxBv</link>
+      <guid isPermaLink="false">932cc6e8744407d481aa4779f43373d5ccb73afd59d6a61eb545c562b5746a76</guid>
+      <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;FECHA DE PUBLICACIÓN CNMV:&lt;/strong&gt; 15/12/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Empresa:&lt;/strong&gt; MAPFRE, S.A.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Declarante:&lt;/strong&gt; Carla Taboada Diez&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número de registro:&lt;/strong&gt; 2026155232&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Motivo:&lt;/strong&gt; Persona con Responsabilidad de Dirección&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;strong&gt;Operaciones:&lt;/strong&gt; no se pudieron extraer automáticamente del documento.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.cnmv.es/webservices/verdocumento/ver?e=gu87MoErms5%2bX5JoHHUq5bgFVYnOwxcxgjZhyrXRasn00jEuhbk%2bTc0vHNC%2bVxBv"&gt;Abrir documento oficial de la CNMV&lt;/a&gt;&lt;/p&gt;</description>
       <category>CNMV DIRECTIVOS</category>
     </item>
     <item>
