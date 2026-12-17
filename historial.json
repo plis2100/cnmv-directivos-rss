@@ -60,6 +60,21 @@
     "detalle_extraido": true
   },
   {
+    "id": "ccf420642a1fe3e025ab35d501830576be83b9fa34545e397793b46a45048a44",
+    "registro": "2026155857",
+    "titulo": "16/12/2026 | CNMV DIRECTIVOS | MERLIN PROPERTIES, SOCIMI, S.A. | Jose Luis de Mora Gil-Gallardo | COMPRA: 10.000 acciones | 10,6500 EUR | Operación: 16/12/2026 | XMAD",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=wPa7dvNiMzZwDdtYar6zvVggXn1BSkgMdf3itqvDR3z00jEuhbk%2bTc0vHNC%2bVxBv",
+    "url_empresa": "https://www.cnmv.es/portal/Consultas/datosentidad.aspx?nif=A86977790",
+    "url_documento": "https://www.cnmv.es/webservices/verdocumento/ver?e=wPa7dvNiMzZwDdtYar6zvVggXn1BSkgMdf3itqvDR3z00jEuhbk%2bTc0vHNC%2bVxBv",
+    "descripcion": "<p><strong>FECHA DE PUBLICACIÓN CNMV:</strong> 16/12/2026</p><p><strong>Empresa:</strong> MERLIN PROPERTIES, SOCIMI, S.A.</p><p><strong>Declarante:</strong> Jose Luis de Mora Gil-Gallardo</p><p><strong>Número de registro:</strong> 2026155857</p><p><strong>Motivo:</strong> Persona con Responsabilidad de Dirección</p><hr><p><strong>OPERACIONES DECLARADAS</strong></p><ul><li><strong>Compra:</strong> 10.000 acciones; <strong>precio:</strong> 10,6500 EUR; <strong>fecha de operación:</strong> 16/12/2026; <strong>mercado:</strong> XMAD.</li></ul><p><a href=\"https://www.cnmv.es/webservices/verdocumento/ver?e=wPa7dvNiMzZwDdtYar6zvVggXn1BSkgMdf3itqvDR3z00jEuhbk%2bTc0vHNC%2bVxBv\">Abrir documento oficial de la CNMV</a></p>",
+    "fecha": "2026-12-16T12:00:00+01:00",
+    "empresa": "MERLIN PROPERTIES, SOCIMI, S.A.",
+    "declarante": "Jose Luis de Mora Gil-Gallardo",
+    "fecha_texto": "16/12/2026",
+    "motivo": "Persona con Responsabilidad de Dirección",
+    "detalle_extraido": true
+  },
+  {
     "id": "42c7b2760e865e4f89a6a251ebfe9a177c057c18104320177b3493c4377bf797",
     "registro": "2026154922",
     "titulo": "15/12/2026 | CNMV DIRECTIVOS | EBRO FOODS, S.A. | CORPORACIÓN ECONÓMICA DELTA, S.A. | COMPRA: 3.015 acciones | 17,8000 EUR | Operación: 14/12/2026 | XMAD | +1 operaciones",
