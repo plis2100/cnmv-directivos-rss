@@ -45,6 +45,21 @@
     "detalle_extraido": true
   },
   {
+    "id": "9b9ca4971873305b112d616b7c161c946ae371ebae50baa2482ef1e29d40127f",
+    "registro": "2026159147",
+    "titulo": "21/12/2026 | CNMV DIRECTIVOS | PROMOTORA DE INFORMACIONES, S.A. | JOSEPH OUGHOURLIAN | COMPRA: 60.000 acciones | 2,0000 EUR | Operación: 16/12/2026 | XMAD",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=Qdjd%2fq8ZK3q5VsGe%2b6p3slr%2bJX%2fUh4M86JKDEILb3VH00jEuhbk%2bTc0vHNC%2bVxBv",
+    "url_empresa": "https://www.cnmv.es/portal/Consultas/datosentidad.aspx?nif=A28297059",
+    "url_documento": "https://www.cnmv.es/webservices/verdocumento/ver?e=Qdjd%2fq8ZK3q5VsGe%2b6p3slr%2bJX%2fUh4M86JKDEILb3VH00jEuhbk%2bTc0vHNC%2bVxBv",
+    "descripcion": "<p><strong>FECHA DE PUBLICACIÓN CNMV:</strong> 21/12/2026</p><p><strong>Empresa:</strong> PROMOTORA DE INFORMACIONES, S.A.</p><p><strong>Declarante:</strong> JOSEPH OUGHOURLIAN</p><p><strong>Número de registro:</strong> 2026159147</p><p><strong>Motivo:</strong> Persona con Responsabilidad de Dirección</p><hr><p><strong>OPERACIONES DECLARADAS</strong></p><ul><li><strong>Compra:</strong> 60.000 acciones; <strong>precio:</strong> 2,0000 EUR; <strong>fecha de operación:</strong> 16/12/2026; <strong>mercado:</strong> XMAD.</li></ul><p><a href=\"https://www.cnmv.es/webservices/verdocumento/ver?e=Qdjd%2fq8ZK3q5VsGe%2b6p3slr%2bJX%2fUh4M86JKDEILb3VH00jEuhbk%2bTc0vHNC%2bVxBv\">Abrir documento oficial de la CNMV</a></p>",
+    "fecha": "2026-12-21T12:00:00+01:00",
+    "empresa": "PROMOTORA DE INFORMACIONES, S.A.",
+    "declarante": "JOSEPH OUGHOURLIAN",
+    "fecha_texto": "21/12/2026",
+    "motivo": "Persona con Responsabilidad de Dirección",
+    "detalle_extraido": true
+  },
+  {
     "id": "5c62d1ec0e5f6c9480a99202e7e63722a0dc7986df5ebf3a94195f477ac86ad0",
     "registro": "2026158272",
     "titulo": "18/12/2026 | CNMV DIRECTIVOS | MERLIN PROPERTIES, SOCIMI, S.A. | Francisca Ortega | COMPRA: 896 acciones | 11,1700 EUR | Operación: 18/12/2026 | XMAD",

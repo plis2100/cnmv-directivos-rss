@@ -5,7 +5,7 @@
     <link>https://www.cnmv.es/portal/Consultas/Directivos-Consulta</link>
     <description>Operaciones de directivos y personas vinculadas publicadas por la CNMV.</description>
     <language>es-ES</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:48:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:07:19 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link href="https://raw.githubusercontent.com/plis2100/cnmv-directivos-rss/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -30,6 +30,14 @@
       <guid isPermaLink="false">8015e2e7234bc6a7fcfdb17d953c36890177c5dfe53c190d2d51482ea7f03ed4</guid>
       <pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;FECHA DE PUBLICACIÓN CNMV:&lt;/strong&gt; 21/12/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Empresa:&lt;/strong&gt; GRUPO EZENTIS, S.A.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Declarante:&lt;/strong&gt; ELÉCTRICA NURIEL, S.L.U.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número de registro:&lt;/strong&gt; 2026159018&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Motivo:&lt;/strong&gt; Persona Estrechamente Vinculada&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;strong&gt;OPERACIONES DECLARADAS&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Compra:&lt;/strong&gt; 76 acciones; &lt;strong&gt;precio:&lt;/strong&gt; 0,0500 EUR; &lt;strong&gt;fecha de operación:&lt;/strong&gt; 17/12/2026; &lt;strong&gt;mercado:&lt;/strong&gt; XMAD.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Compra:&lt;/strong&gt; 131 acciones; &lt;strong&gt;precio:&lt;/strong&gt; 0,0500 EUR; &lt;strong&gt;fecha de operación:&lt;/strong&gt; 18/12/2026; &lt;strong&gt;mercado:&lt;/strong&gt; XMAD.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.cnmv.es/webservices/verdocumento/ver?e=wtTFWTTEBjs2Elh2O8tfnmrduPVE4thKGaBSUJ%2fNeGz00jEuhbk%2bTc0vHNC%2bVxBv"&gt;Abrir documento oficial de la CNMV&lt;/a&gt;&lt;/p&gt;</description>
+      <category>CNMV DIRECTIVOS</category>
+    </item>
+    <item>
+      <title>21/12/2026 | CNMV DIRECTIVOS | PROMOTORA DE INFORMACIONES, S.A. | JOSEPH OUGHOURLIAN | COMPRA: 60.000 acciones | 2,0000 EUR | Operación: 16/12/2026 | XMAD</title>
+      <link>https://www.cnmv.es/webservices/verdocumento/ver?e=Qdjd%2fq8ZK3q5VsGe%2b6p3slr%2bJX%2fUh4M86JKDEILb3VH00jEuhbk%2bTc0vHNC%2bVxBv</link>
+      <guid isPermaLink="false">9b9ca4971873305b112d616b7c161c946ae371ebae50baa2482ef1e29d40127f</guid>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;FECHA DE PUBLICACIÓN CNMV:&lt;/strong&gt; 21/12/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Empresa:&lt;/strong&gt; PROMOTORA DE INFORMACIONES, S.A.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Declarante:&lt;/strong&gt; JOSEPH OUGHOURLIAN&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número de registro:&lt;/strong&gt; 2026159147&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Motivo:&lt;/strong&gt; Persona con Responsabilidad de Dirección&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;strong&gt;OPERACIONES DECLARADAS&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Compra:&lt;/strong&gt; 60.000 acciones; &lt;strong&gt;precio:&lt;/strong&gt; 2,0000 EUR; &lt;strong&gt;fecha de operación:&lt;/strong&gt; 16/12/2026; &lt;strong&gt;mercado:&lt;/strong&gt; XMAD.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.cnmv.es/webservices/verdocumento/ver?e=Qdjd%2fq8ZK3q5VsGe%2b6p3slr%2bJX%2fUh4M86JKDEILb3VH00jEuhbk%2bTc0vHNC%2bVxBv"&gt;Abrir documento oficial de la CNMV&lt;/a&gt;&lt;/p&gt;</description>
       <category>CNMV DIRECTIVOS</category>
     </item>
     <item>
