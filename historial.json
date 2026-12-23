@@ -150,6 +150,36 @@
     "detalle_extraido": true
   },
   {
+    "id": "fb98b3037b3c1027882f8ea72530507ae2fcd9176ab942a973674c4ad65d63e8",
+    "registro": "2026159785",
+    "titulo": "22/12/2026 | CNMV DIRECTIVOS | EBRO FOODS, S.A. | GRUPO TRADIFIN, SL | COMPRA: 53.061 acciones | 17,9000 EUR | Operación: 21/12/2026 | XMAD",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=62ABAUMrJVrPaBL4jCEHfPkKrA8eRQwAuRTqS31wTcf00jEuhbk%2bTc0vHNC%2bVxBv",
+    "url_empresa": "https://www.cnmv.es/portal/Consultas/datosentidad.aspx?nif=A47412333",
+    "url_documento": "https://www.cnmv.es/webservices/verdocumento/ver?e=62ABAUMrJVrPaBL4jCEHfPkKrA8eRQwAuRTqS31wTcf00jEuhbk%2bTc0vHNC%2bVxBv",
+    "descripcion": "<p><strong>FECHA DE PUBLICACIÓN CNMV:</strong> 22/12/2026</p><p><strong>Empresa:</strong> EBRO FOODS, S.A.</p><p><strong>Declarante:</strong> GRUPO TRADIFIN, SL</p><p><strong>Número de registro:</strong> 2026159785</p><p><strong>Motivo:</strong> Persona Estrechamente Vinculada</p><hr><p><strong>OPERACIONES DECLARADAS</strong></p><ul><li><strong>Compra:</strong> 53.061 acciones; <strong>precio:</strong> 17,9000 EUR; <strong>fecha de operación:</strong> 21/12/2026; <strong>mercado:</strong> XMAD.</li></ul><p><a href=\"https://www.cnmv.es/webservices/verdocumento/ver?e=62ABAUMrJVrPaBL4jCEHfPkKrA8eRQwAuRTqS31wTcf00jEuhbk%2bTc0vHNC%2bVxBv\">Abrir documento oficial de la CNMV</a></p>",
+    "fecha": "2026-12-22T12:00:00+01:00",
+    "empresa": "EBRO FOODS, S.A.",
+    "declarante": "GRUPO TRADIFIN, SL",
+    "fecha_texto": "22/12/2026",
+    "motivo": "Persona Estrechamente Vinculada",
+    "detalle_extraido": true
+  },
+  {
+    "id": "672bf6a351f436a131eaa1432e44ba31191635abbaa4e617d1b498b08ad25d86",
+    "registro": "2026159840",
+    "titulo": "22/12/2026 | CNMV DIRECTIVOS | FOMENTO DE CONSTRUCCIONES Y CONTRATAS, S.A. | GERARDO KURI KAUFMANN | COMPRA: 14.186 acciones | 10,8000 EUR | Operación: 17/12/2026 | XMAD | +3 operaciones",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=N51qEh5pz9JM36yT57nxqTIwDCd3qfmxa3d0pVXc9U300jEuhbk%2bTc0vHNC%2bVxBv",
+    "url_empresa": "https://www.cnmv.es/portal/Consultas/datosentidad.aspx?nif=A-28037224",
+    "url_documento": "https://www.cnmv.es/webservices/verdocumento/ver?e=N51qEh5pz9JM36yT57nxqTIwDCd3qfmxa3d0pVXc9U300jEuhbk%2bTc0vHNC%2bVxBv",
+    "descripcion": "<p><strong>FECHA DE PUBLICACIÓN CNMV:</strong> 22/12/2026</p><p><strong>Empresa:</strong> FOMENTO DE CONSTRUCCIONES Y CONTRATAS, S.A.</p><p><strong>Declarante:</strong> GERARDO KURI KAUFMANN</p><p><strong>Número de registro:</strong> 2026159840</p><p><strong>Motivo:</strong> Persona con Responsabilidad de Dirección</p><hr><p><strong>OPERACIONES DECLARADAS</strong></p><ul><li><strong>Compra:</strong> 14.186 acciones; <strong>precio:</strong> 10,8000 EUR; <strong>fecha de operación:</strong> 17/12/2026; <strong>mercado:</strong> XMAD.</li><li><strong>Compra:</strong> 5.000 acciones; <strong>precio:</strong> 10,7800 EUR; <strong>fecha de operación:</strong> 18/12/2026; <strong>mercado:</strong> XMAD.</li><li><strong>Compra:</strong> 1.395 acciones; <strong>precio:</strong> 10,7600 EUR; <strong>fecha de operación:</strong> 21/12/2026; <strong>mercado:</strong> XMAD.</li><li><strong>Compra:</strong> 1.410 acciones; <strong>precio:</strong> 10,7500 EUR; <strong>fecha de operación:</strong> 22/12/2026; <strong>mercado:</strong> XMAD.</li></ul><p><a href=\"https://www.cnmv.es/webservices/verdocumento/ver?e=N51qEh5pz9JM36yT57nxqTIwDCd3qfmxa3d0pVXc9U300jEuhbk%2bTc0vHNC%2bVxBv\">Abrir documento oficial de la CNMV</a></p>",
+    "fecha": "2026-12-22T12:00:00+01:00",
+    "empresa": "FOMENTO DE CONSTRUCCIONES Y CONTRATAS, S.A.",
+    "declarante": "GERARDO KURI KAUFMANN",
+    "fecha_texto": "22/12/2026",
+    "motivo": "Persona con Responsabilidad de Dirección",
+    "detalle_extraido": true
+  },
+  {
     "id": "58886f75de2fdb1aa891e1cd9323684a8fbad3a75da232185f8f774a0fd7d0fc",
     "registro": "2026158617",
     "titulo": "21/12/2026 | CNMV DIRECTIVOS | BANCO SANTANDER, S.A. | BAFIMAR, S.L. | COMPRA: 25.000 acciones | 10,1500 EUR | Operación: 17/12/2026 | XMAD | +4 operaciones",
