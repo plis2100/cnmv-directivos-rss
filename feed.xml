@@ -5,9 +5,25 @@
     <link>https://www.cnmv.es/portal/Consultas/Directivos-Consulta</link>
     <description>Operaciones de directivos y personas vinculadas publicadas por la CNMV.</description>
     <language>es-ES</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:50:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:23:14 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link href="https://raw.githubusercontent.com/plis2100/cnmv-directivos-rss/main/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>25/12/2026 | CNMV DIRECTIVOS | AZKOYEN, S.A. | INSTITUTO NAVARRO DE INVERSIONES S.L.U. | COMPRA: 2.569 acciones | 10,2000 EUR | Operación: 23/12/2026 | XMAD</title>
+      <link>https://www.cnmv.es/webservices/verdocumento/ver?e=JLZX7i0akIAI%2bW72xq17hc49wNdroflO6Qt1dMUjFa%2f00jEuhbk%2bTc0vHNC%2bVxBv</link>
+      <guid isPermaLink="false">6c4ad0a4456dc8d0d4af5b78242828221e2e9ef06777f9fe905721ba88a71377</guid>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;FECHA DE PUBLICACIÓN CNMV:&lt;/strong&gt; 25/12/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Empresa:&lt;/strong&gt; AZKOYEN, S.A.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Declarante:&lt;/strong&gt; INSTITUTO NAVARRO DE INVERSIONES S.L.U.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número de registro:&lt;/strong&gt; 2026160760&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Motivo:&lt;/strong&gt; Persona Estrechamente Vinculada&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;strong&gt;OPERACIONES DECLARADAS&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Compra:&lt;/strong&gt; 2.569 acciones; &lt;strong&gt;precio:&lt;/strong&gt; 10,2000 EUR; &lt;strong&gt;fecha de operación:&lt;/strong&gt; 23/12/2026; &lt;strong&gt;mercado:&lt;/strong&gt; XMAD.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.cnmv.es/webservices/verdocumento/ver?e=JLZX7i0akIAI%2bW72xq17hc49wNdroflO6Qt1dMUjFa%2f00jEuhbk%2bTc0vHNC%2bVxBv"&gt;Abrir documento oficial de la CNMV&lt;/a&gt;&lt;/p&gt;</description>
+      <category>CNMV DIRECTIVOS</category>
+    </item>
+    <item>
+      <title>25/12/2026 | CNMV DIRECTIVOS | AZKOYEN, S.A. | INSTITUTO NAVARRO DE INVERSIONES S.L.U. | COMPRA: 15 acciones | 10,2000 EUR | Operación: 24/12/2026 | XMAD</title>
+      <link>https://www.cnmv.es/webservices/verdocumento/ver?e=JLZX7i0akIAI%2bW72xq17hYqjd%2fR2sjlp6nVVrXIIC0n00jEuhbk%2bTc0vHNC%2bVxBv</link>
+      <guid isPermaLink="false">f6cdade67dd02b906ea490e792f949e6e4469ad4b2f3487fd85d60246ea80fea</guid>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;FECHA DE PUBLICACIÓN CNMV:&lt;/strong&gt; 25/12/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Empresa:&lt;/strong&gt; AZKOYEN, S.A.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Declarante:&lt;/strong&gt; INSTITUTO NAVARRO DE INVERSIONES S.L.U.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número de registro:&lt;/strong&gt; 2026160761&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Motivo:&lt;/strong&gt; Persona Estrechamente Vinculada&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;strong&gt;OPERACIONES DECLARADAS&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Compra:&lt;/strong&gt; 15 acciones; &lt;strong&gt;precio:&lt;/strong&gt; 10,2000 EUR; &lt;strong&gt;fecha de operación:&lt;/strong&gt; 24/12/2026; &lt;strong&gt;mercado:&lt;/strong&gt; XMAD.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.cnmv.es/webservices/verdocumento/ver?e=JLZX7i0akIAI%2bW72xq17hYqjd%2fR2sjlp6nVVrXIIC0n00jEuhbk%2bTc0vHNC%2bVxBv"&gt;Abrir documento oficial de la CNMV&lt;/a&gt;&lt;/p&gt;</description>
+      <category>CNMV DIRECTIVOS</category>
+    </item>
     <item>
       <title>24/12/2026 | CNMV DIRECTIVOS | AMREST HOLDINGS, SE | Ismael Sánchez Moreno | VENTA: 1.000 acciones | 2,0000 EUR | Operación: 21/12/2026 | XOFF</title>
       <link>https://www.cnmv.es/webservices/verdocumento/ver?e=JLZX7i0akIAI%2bW72xq17hdLrY%2ffo3OYFoHD4Vp4CvPn00jEuhbk%2bTc0vHNC%2bVxBv</link>
