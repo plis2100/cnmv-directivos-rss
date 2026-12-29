@@ -60,6 +60,21 @@
     "detalle_extraido": true
   },
   {
+    "id": "dbc2fade9204e6165492a80d1066ee604c802efd7f3d827089fba5f98d6cdde2",
+    "registro": "2026161123",
+    "titulo": "28/12/2026 | CNMV DIRECTIVOS | VISCOFAN, S.A. | OSCAR PONZ TORRECILLAS",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=5wA2cx7gJigW0E1Zneb%2bZndpGEzWG9cvvIqrlhrW43z00jEuhbk%2bTc0vHNC%2bVxBv",
+    "url_empresa": "https://www.cnmv.es/portal/Consultas/datosentidad.aspx?nif=A-31065501",
+    "url_documento": "https://www.cnmv.es/webservices/verdocumento/ver?e=5wA2cx7gJigW0E1Zneb%2bZndpGEzWG9cvvIqrlhrW43z00jEuhbk%2bTc0vHNC%2bVxBv",
+    "descripcion": "<p><strong>FECHA DE PUBLICACIÓN CNMV:</strong> 28/12/2026</p><p><strong>Empresa:</strong> VISCOFAN, S.A.</p><p><strong>Declarante:</strong> OSCAR PONZ TORRECILLAS</p><p><strong>Número de registro:</strong> 2026161123</p><p><strong>Motivo:</strong> Persona con Responsabilidad de Dirección</p><hr><p><strong>Operaciones:</strong> no se pudieron extraer automáticamente del documento.</p><p><a href=\"https://www.cnmv.es/webservices/verdocumento/ver?e=5wA2cx7gJigW0E1Zneb%2bZndpGEzWG9cvvIqrlhrW43z00jEuhbk%2bTc0vHNC%2bVxBv\">Abrir documento oficial de la CNMV</a></p>",
+    "fecha": "2026-12-28T12:00:00+01:00",
+    "empresa": "VISCOFAN, S.A.",
+    "declarante": "OSCAR PONZ TORRECILLAS",
+    "fecha_texto": "28/12/2026",
+    "motivo": "Persona con Responsabilidad de Dirección",
+    "detalle_extraido": true
+  },
+  {
     "id": "6c4ad0a4456dc8d0d4af5b78242828221e2e9ef06777f9fe905721ba88a71377",
     "registro": "2026160760",
     "titulo": "25/12/2026 | CNMV DIRECTIVOS | AZKOYEN, S.A. | INSTITUTO NAVARRO DE INVERSIONES S.L.U. | COMPRA: 2.569 acciones | 10,2000 EUR | Operación: 23/12/2026 | XMAD",
