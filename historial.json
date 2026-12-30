@@ -90,6 +90,36 @@
     "detalle_extraido": true
   },
   {
+    "id": "46f56b4198246401789cc8c22484613ac6876063f5e261b94ae50d5b491f8bc0",
+    "registro": "2026161425",
+    "titulo": "29/12/2026 | CNMV DIRECTIVOS | AZKOYEN, S.A. | INSTITUTO NAVARRO DE INVERSIONES S.L.U. | COMPRA: 146 acciones | 10,2000 EUR | Operación: 29/12/2026 | XMAD",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=jEdD4DHZhU%2f9fvY3arY%2fWMJHyOuxNE7fXA40xkG3dCD00jEuhbk%2bTc0vHNC%2bVxBv",
+    "url_empresa": "https://www.cnmv.es/portal/Consultas/datosentidad.aspx?nif=A-31065618",
+    "url_documento": "https://www.cnmv.es/webservices/verdocumento/ver?e=jEdD4DHZhU%2f9fvY3arY%2fWMJHyOuxNE7fXA40xkG3dCD00jEuhbk%2bTc0vHNC%2bVxBv",
+    "descripcion": "<p><strong>FECHA DE PUBLICACIÓN CNMV:</strong> 29/12/2026</p><p><strong>Empresa:</strong> AZKOYEN, S.A.</p><p><strong>Declarante:</strong> INSTITUTO NAVARRO DE INVERSIONES S.L.U.</p><p><strong>Número de registro:</strong> 2026161425</p><p><strong>Motivo:</strong> Persona Estrechamente Vinculada</p><hr><p><strong>OPERACIONES DECLARADAS</strong></p><ul><li><strong>Compra:</strong> 146 acciones; <strong>precio:</strong> 10,2000 EUR; <strong>fecha de operación:</strong> 29/12/2026; <strong>mercado:</strong> XMAD.</li></ul><p><a href=\"https://www.cnmv.es/webservices/verdocumento/ver?e=jEdD4DHZhU%2f9fvY3arY%2fWMJHyOuxNE7fXA40xkG3dCD00jEuhbk%2bTc0vHNC%2bVxBv\">Abrir documento oficial de la CNMV</a></p>",
+    "fecha": "2026-12-29T12:00:00+01:00",
+    "empresa": "AZKOYEN, S.A.",
+    "declarante": "INSTITUTO NAVARRO DE INVERSIONES S.L.U.",
+    "fecha_texto": "29/12/2026",
+    "motivo": "Persona Estrechamente Vinculada",
+    "detalle_extraido": true
+  },
+  {
+    "id": "4feb5fa207be5c556133aae2954b1daba630e3d7a7262b68fd3baf66a2234c7a",
+    "registro": "2026161426",
+    "titulo": "29/12/2026 | CNMV DIRECTIVOS | AZKOYEN, S.A. | INSTITUTO NAVARRO DE INVERSIONES S.L.U. | COMPRA: 27.703 acciones | 10,2000 EUR | Operación: 28/12/2026 | XMAD",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=jEdD4DHZhU%2f9fvY3arY%2fWI0sxiha2sFhWSmXg4s8%2fW%2f00jEuhbk%2bTc0vHNC%2bVxBv",
+    "url_empresa": "https://www.cnmv.es/portal/Consultas/datosentidad.aspx?nif=A-31065618",
+    "url_documento": "https://www.cnmv.es/webservices/verdocumento/ver?e=jEdD4DHZhU%2f9fvY3arY%2fWI0sxiha2sFhWSmXg4s8%2fW%2f00jEuhbk%2bTc0vHNC%2bVxBv",
+    "descripcion": "<p><strong>FECHA DE PUBLICACIÓN CNMV:</strong> 29/12/2026</p><p><strong>Empresa:</strong> AZKOYEN, S.A.</p><p><strong>Declarante:</strong> INSTITUTO NAVARRO DE INVERSIONES S.L.U.</p><p><strong>Número de registro:</strong> 2026161426</p><p><strong>Motivo:</strong> Persona Estrechamente Vinculada</p><hr><p><strong>OPERACIONES DECLARADAS</strong></p><ul><li><strong>Compra:</strong> 27.703 acciones; <strong>precio:</strong> 10,2000 EUR; <strong>fecha de operación:</strong> 28/12/2026; <strong>mercado:</strong> XMAD.</li></ul><p><a href=\"https://www.cnmv.es/webservices/verdocumento/ver?e=jEdD4DHZhU%2f9fvY3arY%2fWI0sxiha2sFhWSmXg4s8%2fW%2f00jEuhbk%2bTc0vHNC%2bVxBv\">Abrir documento oficial de la CNMV</a></p>",
+    "fecha": "2026-12-29T12:00:00+01:00",
+    "empresa": "AZKOYEN, S.A.",
+    "declarante": "INSTITUTO NAVARRO DE INVERSIONES S.L.U.",
+    "fecha_texto": "29/12/2026",
+    "motivo": "Persona Estrechamente Vinculada",
+    "detalle_extraido": true
+  },
+  {
     "id": "3e5d7023444f5a66d7b51f9145605b86b5a6dafe3e78906aea53abd62ec10ec9",
     "registro": "2026161118",
     "titulo": "28/12/2026 | CNMV DIRECTIVOS | DESARROLLOS ESPECIALES DE SISTEMAS DE ANCLAJES, S.A. | AGUSTÍN CHECA JIMÉNEZ",
